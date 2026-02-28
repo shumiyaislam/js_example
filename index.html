@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<meta name="title" content="Web With Shumiya">
+	<meta name="description" content="Web With Shumiya">
+	<meta name="keywords" content="tutorial,html,css">
+	<meta name="robots" content="index, follow">
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<meta name="language" content="English">
+	<meta name="revisit-after" content="content=1 days">
+	<meta name="author" content="Shumiya Islam">
+	<title>js example</title>
+	<!-- font links -->
+	
+	<!-- css links -->
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/media.css">
+	
+</head>
+<body>
+
+
+	<section>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12">
+
+					<!-- ex1 -->
+					<div class="border-bottom">
+						<h2>Click the button to show date</h2>
+						<button onclick="showDate()" class="btn btn-dark" type="button">Show Date</button>
+						<h3 id="sd"></h3>
+					</div>
+
+
+					<!-- ex2 -->
+					<div class="border-bottom">
+					
+						<h2>Click the button to show date</h2>
+						<button type="button" onclick="showDate2()" class="btn btn-dark">Show Date</button>
+						<h3 id="sdate">The date is...</h3>
+					</div>
+
+
+					<!-- ex3 -->
+					<div class="border-bottom">
+					
+						<h2>Click the button to show text</h2>
+						<button type="button" onclick="showTxt()" class="btn btn-dark">Show Text</button>
+						<h3 id="stext">The message is...</h3>
+					</div>
+
+					
+					<!-- ex4 -->
+					<div class="border-bottom">
+						<h2>Click the button to on/off the bulb</h2>
+
+						<button type="button" class="btn btn-dark" onclick="bulbOn()">Bulb On</button>
+						<button type="button" class="btn btn-dark" onclick="bulbOff()">Bulb Off</button>
+
+						<img id="bulb" src="img/off.gif" alt="js">
+					
+					</div>
+
+
+					<!-- ex5 -->
+					<div class="border-bottom">
+					
+						<h2>Click the button to change style</h2>
+						<button type="button" onclick="changeStyle()" class="btn btn-dark">Show Text</button>
+						<h3 id="style">The change is...</h3>
+					</div>
+
+
+					<!-- ex6 -->
+					<div class="border-bottom">
+						<h2>Click the button to show/hide the text</h2>
+
+						<button type="button" class="btn btn-dark" onmouseover="showText()">Show</button>
+						<button type="button" class="btn btn-dark" onmouseover="hideText()">Hide</button>
+
+						<h3 id="s_h">The change is...</h3>
+					
+					</div>
+
+
+					<!-- ex7 -->
+					<div class="border-bottom">
+						<h2>Click the button to show the number using document.write, window.alert,console.log also window.print</h2>
+
+						<button onclick="dWrite()" class="btn btn-dark">document.write</button>
+
+						<button onclick="wAlert()" class="btn btn-dark">window.alert</button>
+
+						<button onclick="cLog()" class="btn btn-dark">console.log</button>
+
+						<button onclick="wPrint()" class="btn btn-dark">Print this page</button>
+
+
+
+	
+					 </div>
+
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- js links -->
+	<script src="js/bootstrap.bundle.min.js"></script>
+	<script src="js/script.js"></script>
+</body>
+</html>
